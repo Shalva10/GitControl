@@ -12,4 +12,10 @@ public class TestController : ControllerBase
     {
         return Ok("Hello World");
     }
+
+    [HttpGet("TestIt2")]
+    public IActionResult Get2()
+    {
+        return Ok("Hello World Again");
+    }
 }
